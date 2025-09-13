@@ -5,7 +5,7 @@
     --banner-background-color: rgb(246 250 255);
 }
 
-* {
+*{
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -16,10 +16,6 @@ body {
 }
 
 /* ######## header-section###### */
-
-header {
-    /* box-shadow: 0px 0px 5px 0px rgb(126, 126, 127); */
-}
 
 .container {
     width: 1200px;
@@ -143,7 +139,6 @@ header {
     padding: 5px;
 }
 
-.features div img {}
 
 .features div p {
     padding: 10px;
@@ -511,7 +506,6 @@ footer {
     padding: 20px 0px;
 }
 
-.footer-content-col ul {}
 
 .footer-content-col ul li {
     list-style-type: none;
